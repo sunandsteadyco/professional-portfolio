@@ -659,3 +659,20 @@ details[open] summary {
         padding: 18px;
     }
 }
+/* Accessible links on dark introduction panels */
+
+.portfolio-intro p a,
+.portfolio-intro p a:visited {
+    color: #9DE1E1;
+    text-decoration: underline;
+}
+
+.portfolio-intro p a:hover,
+.portfolio-intro p a:focus-visible {
+    color: #FFFFFF;
+}
+
+.portfolio-intro p a:focus-visible {
+    outline: 2px solid #9DE1E1;
+    outline-offset: 4px;
+}
